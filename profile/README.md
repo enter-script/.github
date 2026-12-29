@@ -5,6 +5,8 @@
 
 # EnterScript
 
+**EnterScript Presente Futuro**
+
 Ligamos o ERP aos outros sistemas da empresa, com registro do que entrou, do que saiu e do que falhou.
 
 ## EnterScript Connect (Beta)
@@ -18,6 +20,10 @@ O EnterScript Connect, ou ESC, integra o Sage X3 com diversos e-commerces, como 
 
 [Solicitar uma demonstração](https://enterscript.com/ir/whatsapp/)
 
+## ES Suíte Fiscal (Beta)
+
+A ES Suíte Fiscal emite NFS-e no padrão nacional dentro do Sage X3 e está preparada para IBS e CBS.
+
 ## O que fazemos
 
 - **Integrações para ERP:** vendas online, fiscal, contábil e câmbio.
@@ -26,6 +32,6 @@ O EnterScript Connect, ou ESC, integra o Sage X3 com diversos e-commerces, como 
 
 ## Contato
 
-[enterscript.com](https://enterscript.com/) · [LinkedIn](https://www.linkedin.com/company/enterscript) · [Instagram](https://instagram.com/enterscript)
+[enterscript.com](https://enterscript.com/) · [Blog](https://blog.enterscript.com/) · [LinkedIn](https://www.linkedin.com/company/enterscript) · [Instagram](https://instagram.com/enterscript) · [YouTube](https://www.youtube.com/@enterscript)
 
 Curitiba, para Brasil e exterior.
