@@ -3,7 +3,7 @@
   <img alt="EnterScript: integraciones para Sage X3 y otros ERP" src="https://raw.githubusercontent.com/enter-script/.github/main/profile/assets/GitHub-banner-claro-es.png" width="100%">
 </picture>
 
-[Português](https://github.com/enter-script/.github/blob/main/profile/README.md) · Español
+[Português](https://github.com/enter-script/.github/blob/main/profile/README.md) · [English](https://github.com/enter-script/.github/blob/main/profile/README.en.md) · Español
 
 # EnterScript
 
